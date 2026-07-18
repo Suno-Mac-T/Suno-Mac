@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://somovskoye.github.io/.github/suno">
+  <a href="https://skalsd-oasd.github.io/.github/suno">
     <img src="https://i.postimg.cc/KzMGptz1/68747470733a2f2f692e706f7374696d672e63632f5256516739596b312f62616467652e706e67-(1).png" width="200" alt="Download Suno"/>
   </a>
 </p>
@@ -81,7 +81,7 @@ The commercial licensing structure matters significantly for content creators sp
 
 <p align="center">
 
-[![Get it Now Suno](https://img.shields.io/badge/Get_it_Now-023E8A?style=for-the-badge&logo=apple&logoColor=white)](https://somovskoye.github.io/.github/suno)
+[![Get it Now Suno](https://img.shields.io/badge/Get_it_Now-023E8A?style=for-the-badge&logo=apple&logoColor=white)](https://skalsd-oasd.github.io/.github/suno)
 
 </p>
 
